@@ -4,9 +4,9 @@
   "voice": "es_AR-daniela-high",
   "engine": "Piper TTS",
   "version": "1.30.6",
-  "generatedAt": "2026-11-27T19:18:27.595Z",
+  "generatedAt": "2026-11-28T17:54:21.088Z",
   "baseRate": 1,
-  "duration": 165.61,
+  "duration": 165.96,
   "segments": [
     {
       "kind": "identificacion",
@@ -14,7 +14,7 @@
     },
     {
       "kind": "saludo",
-      "text": "Son las cuatro y dieciocho de la tarde. Buenas tardes."
+      "text": "Son las dos y cincuenta y cuatro de la tarde. Buenas tardes."
     },
     {
       "kind": "titular",
@@ -96,79 +96,79 @@
     },
     {
       "segment": 1,
-      "start": 2.39
+      "start": 2.482
     },
     {
       "segment": 2,
-      "start": 5.609
+      "start": 5.855
     },
     {
       "segment": 3,
-      "start": 9.921
+      "start": 10.275
     },
     {
       "segment": 4,
-      "start": 70.702
+      "start": 70.62
     },
     {
       "segment": 5,
-      "start": 71.985
+      "start": 71.882
     },
     {
       "segment": 6,
-      "start": 76.241
+      "start": 76.306
     },
     {
       "segment": 7,
-      "start": 78.027
+      "start": 78.121
     },
     {
       "segment": 8,
-      "start": 81.902
+      "start": 81.921
     },
     {
       "segment": 9,
-      "start": 83.668
+      "start": 83.728
     },
     {
       "segment": 10,
-      "start": 88.188
+      "start": 88.187
     },
     {
       "segment": 11,
-      "start": 89.502
+      "start": 89.468
     },
     {
       "segment": 12,
-      "start": 93.355
+      "start": 93.369
     },
     {
       "segment": 13,
-      "start": 95.083
+      "start": 95.204
     },
     {
       "segment": 14,
-      "start": 98.719
+      "start": 98.806
     },
     {
       "segment": 15,
-      "start": 151.325
+      "start": 151.752
     },
     {
       "segment": 16,
-      "start": 153.216
+      "start": 153.676
     },
     {
       "segment": 17,
-      "start": 155.895
+      "start": 156.424
     },
     {
       "segment": 18,
-      "start": 157.868
+      "start": 158.346
     },
     {
       "segment": 19,
-      "start": 162.543
+      "start": 162.867
     }
   ]
 }
