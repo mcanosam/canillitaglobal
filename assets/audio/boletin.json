@@ -4,9 +4,9 @@
   "voice": "es_AR-daniela-high",
   "engine": "Piper TTS",
   "version": "1.30.6",
-  "generatedAt": "2026-12-24T16:59:13.001Z",
+  "generatedAt": "2026-12-25T16:59:15.311Z",
   "baseRate": 1,
-  "duration": 165.74,
+  "duration": 165.98,
   "segments": [
     {
       "kind": "identificacion",
@@ -96,79 +96,79 @@
     },
     {
       "segment": 1,
-      "start": 2.47
+      "start": 2.484
     },
     {
       "segment": 2,
-      "start": 5.795
+      "start": 5.748
     },
     {
       "segment": 3,
-      "start": 10.105
+      "start": 10.072
     },
     {
       "segment": 4,
-      "start": 70.227
+      "start": 70.771
     },
     {
       "segment": 5,
-      "start": 71.506
+      "start": 72.063
     },
     {
       "segment": 6,
-      "start": 75.877
+      "start": 76.408
     },
     {
       "segment": 7,
-      "start": 77.68
+      "start": 78.21
     },
     {
       "segment": 8,
-      "start": 81.702
+      "start": 82.197
     },
     {
       "segment": 9,
-      "start": 83.54
+      "start": 83.998
     },
     {
       "segment": 10,
-      "start": 87.975
+      "start": 88.43
     },
     {
       "segment": 11,
-      "start": 89.248
+      "start": 89.673
     },
     {
       "segment": 12,
-      "start": 93.151
+      "start": 93.546
     },
     {
       "segment": 13,
-      "start": 94.931
+      "start": 95.302
     },
     {
       "segment": 14,
-      "start": 98.596
+      "start": 98.855
     },
     {
       "segment": 15,
-      "start": 151.454
+      "start": 151.895
     },
     {
       "segment": 16,
-      "start": 153.409
+      "start": 153.792
     },
     {
       "segment": 17,
-      "start": 156.111
+      "start": 156.484
     },
     {
       "segment": 18,
-      "start": 158.023
+      "start": 158.368
     },
     {
       "segment": 19,
-      "start": 162.609
+      "start": 162.924
     }
   ]
 }
